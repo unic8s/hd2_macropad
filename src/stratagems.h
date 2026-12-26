@@ -1347,7 +1347,59 @@ const stratagemItem strategemItemList[SG_ITEM_AMOUNT] = {
         &img_las3,
         &img_las1,
         &img_las2,
-        SG_LAS}};
+        SG_LAS},
+    // 94
+    // Shield Piercer
+    {
+        {INPUT_DOWN, INPUT_UP, INPUT_LEFT, INPUT_RIGHT, INPUT_DOWN, INPUT_UP, 0, 0, 0},
+        480,
+        7.75,
+        SHIP_MA | SHIP_SRP,
+        SND_WEAPON,
+        sgBlue,
+        &img_shp3,
+        &img_shp1,
+        &img_shp2,
+        SG_SHP},
+    // 95
+    // Stone Burner
+    {
+        {INPUT_DOWN, INPUT_RIGHT, INPUT_UP, INPUT_DOWN, INPUT_DOWN, 0, 0, 0, 0},
+        300,
+        9.75,
+        SHIP_MA,
+        SND_WEAPON,
+        sgBlue,
+        &img_stb3,
+        &img_stb1,
+        &img_stb2,
+        SG_STB},
+    // 96
+    // Buzzard Mini Nuke Strike
+    {
+        {INPUT_UP, INPUT_LEFT, INPUT_DOWN, INPUT_DOWN, INPUT_UP, INPUT_UP, 0, 0, 0},
+        45,
+        10,
+        SHIP_MA,
+        SND_EAGLE,
+        sgRed,
+        &img_bmns3,
+        &img_bmns1,
+        &img_bmns2,
+        SG_BMNS},
+    // 97
+    // Buzzard Napalm Barrage
+    {
+        {INPUT_UP, INPUT_LEFT, INPUT_LEFT, INPUT_RIGHT, INPUT_DOWN, INPUT_DOWN, 0, 0, 0},
+        45,
+        11,
+        SHIP_MA,
+        SND_EAGLE,
+        sgRed,
+        &img_bnb3,
+        &img_bnb1,
+        &img_bnb2,
+        SG_BNB}};
 
 const stratagemBase strategemBaseList[SG_BASE_AMOUNT] = {
     // 0
@@ -1466,6 +1518,13 @@ const stratagemBase strategemBaseList[SG_BASE_AMOUNT] = {
     // Call in Super Destroyer
     {
         {INPUT_UP, INPUT_UP, INPUT_DOWN, INPUT_DOWN, INPUT_LEFT, INPUT_RIGHT, INPUT_LEFT, INPUT_RIGHT, 0},
+        NULL,
+        NULL},
+
+    // 17
+    // Data Jack
+    {
+        {INPUT_LEFT, INPUT_DOWN, INPUT_RIGHT, INPUT_UP, INPUT_LEFT, INPUT_DOWN, INPUT_DOWN, 0, 0},
         NULL,
         NULL}};
 

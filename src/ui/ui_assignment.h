@@ -122,7 +122,12 @@ extern "C"
         SG_TDM,
 
         SG_LAS,
-        SG_AMW
+        SG_AMW,
+
+        SG_SHP,
+        SG_STB,
+        SG_BMNS,
+        SG_BNB
     };
 
     // Assign stratagems index to UI buttons
@@ -159,6 +164,8 @@ extern "C"
         objects.weapons_bs->user_data = (void *)SG_BS;
         objects.weapons_las->user_data = (void *)SG_LAS;
         objects.weapons_amw->user_data = (void *)SG_AMW;
+        objects.weapons_shp->user_data = (void *)SG_SHP;
+        objects.weapons_stb->user_data = (void *)SG_STB;
 
         // Backpacks
         objects.backpack_bsb->user_data = (void *)SG_BSB;
@@ -233,6 +240,8 @@ extern "C"
         objects.eagle_sr->user_data = (void *)SG_SR;
         objects.eagle_ss->user_data = (void *)SG_ESS;
         objects.eagle_gs->user_data = (void *)SG_EGS;
+        objects.eagle_bmns->user_data = (void *)SG_BMNS;
+        objects.eagle_bnb->user_data = (void *)SG_BNB;
     }
 
 #ifdef __cplusplus

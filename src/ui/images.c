@@ -1,6 +1,6 @@
 #include "images.h"
 
-const ext_img_desc_t images[383] = {
+const ext_img_desc_t images[398] = {
     { "splash", &img_splash },
     { "tabIcons", &img_tab_icons },
     { "IconBack", &img_icon_back },
@@ -384,4 +384,19 @@ const ext_img_desc_t images[383] = {
     { "AMW1", &img_amw1 },
     { "LAS3", &img_las3 },
     { "AMW3", &img_amw3 },
+    { "SHP3", &img_shp3 },
+    { "STB3", &img_stb3 },
+    { "DJ3", &img_dj3 },
+    { "BMNS3", &img_bmns3 },
+    { "BNB3", &img_bnb3 },
+    { "SHP1", &img_shp1 },
+    { "STB1", &img_stb1 },
+    { "DJ1", &img_dj1 },
+    { "BMNS1", &img_bmns1 },
+    { "BNB1", &img_bnb1 },
+    { "SHP2", &img_shp2 },
+    { "STB2", &img_stb2 },
+    { "DJ2", &img_dj2 },
+    { "BMNS2", &img_bmns2 },
+    { "BNB2", &img_bnb2 },
 };

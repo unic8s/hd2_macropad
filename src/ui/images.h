@@ -390,6 +390,21 @@ extern const lv_img_dsc_t img_las1;
 extern const lv_img_dsc_t img_amw1;
 extern const lv_img_dsc_t img_las3;
 extern const lv_img_dsc_t img_amw3;
+extern const lv_img_dsc_t img_shp3;
+extern const lv_img_dsc_t img_stb3;
+extern const lv_img_dsc_t img_dj3;
+extern const lv_img_dsc_t img_bmns3;
+extern const lv_img_dsc_t img_bnb3;
+extern const lv_img_dsc_t img_shp1;
+extern const lv_img_dsc_t img_stb1;
+extern const lv_img_dsc_t img_dj1;
+extern const lv_img_dsc_t img_bmns1;
+extern const lv_img_dsc_t img_bnb1;
+extern const lv_img_dsc_t img_shp2;
+extern const lv_img_dsc_t img_stb2;
+extern const lv_img_dsc_t img_dj2;
+extern const lv_img_dsc_t img_bmns2;
+extern const lv_img_dsc_t img_bnb2;
 
 #ifndef EXT_IMG_DESC_T
 #define EXT_IMG_DESC_T
@@ -399,7 +414,7 @@ typedef struct _ext_img_desc_t {
 } ext_img_desc_t;
 #endif
 
-extern const ext_img_desc_t images[383];
+extern const ext_img_desc_t images[398];
 
 
 #ifdef __cplusplus
